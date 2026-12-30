@@ -12,4 +12,6 @@ allowBuilds:
 # upgrades of the direct dependencies that currently pull them in.
 overrides:
   postcss: 8.5.23
-  ws: 8.20.1
+  ws: 8.23.1
+  '@aws-sdk/xml-builder>fast-xml-parser': 5.12.2
+  '@node-minify/terser>terser': 5.51.4
