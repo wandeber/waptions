@@ -11,5 +11,5 @@ allowBuilds:
 # transitive packages to patched versions without forcing unrelated major
 # upgrades of the direct dependencies that currently pull them in.
 overrides:
-  postcss: 8.5.15
+  postcss: 8.5.23
   ws: 8.20.1
